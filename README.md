@@ -50,15 +50,6 @@ cd backend
 npm install
 ```
 
-Configure `backend/.env` (a default `.env` is already included):
-```env
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/delivery_management
-JWT_SECRET=delivery_mgmt_dev_secret_2026
-JWT_EXPIRES_IN=7d
-CLIENT_URL=http://localhost:5173
-```
-
 Seed initial users, categories, and products into MongoDB:
 ```bash
 npm run seed
@@ -81,14 +72,6 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
-## Default Seeded Accounts
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| Admin | `admin@swiftdrop.com` | `password123` |
-| Delivery Person | `delivery1@swiftdrop.com` | `password123` |
-| Delivery Person | `delivery2@swiftdrop.com` | `password123` |
-| Customer | `customer@swiftdrop.com` | `password123` |
 
 ## Testing
 
